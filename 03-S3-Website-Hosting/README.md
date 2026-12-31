@@ -50,5 +50,24 @@ I uploaded the HTML file and welcome image to the S3 bucket and accessed the web
 <img width="3492" height="1986" alt="s3-website-anonymous-access" src="https://github.com/user-attachments/assets/9942cd37-ab2f-40de-8f9f-d91f95d9df06" />
 
 
+Next, I configured the olivelearning.org URL to redirect access to www.olivelearning.org.
 
+<img width="1667" height="560" alt="Screenshot 2026-12-31 at 12 15 07" src="https://github.com/user-attachments/assets/aa1c4b1d-6252-40fa-af2b-ea10a6380071" />
+
+## Route 53 Configuration
+
+Two A alias records were created in the existing Route 53 public hosted zone. The www domain directs visitors to the S3 bucket hosting the website, while the root domain directs visitors to the second bucket, which redirects requests to the www domain. This allows visitors to access the website with or without entering www. The existing NS and SOA records were left unchanged.
+
+<img width="1483" height="574" alt="Screenshot 2026-12-31 at 12 56 37" src="https://github.com/user-attachments/assets/179dd29c-e0bc-45d7-b5a2-0bbbc1d2d56f" />
+
+## Final Testing and Verification
+
+I tested both domain names in an incognito browser window to ensure the website was accessible to anonymous users. Both domains worked successfully, with the root domain redirecting visitors to the www domain. This confirmed that the S3 hosting, bucket policy and Route 53 configuration were working together.
+
+
+<img width="3584" height="2240" alt="Webiste Testing" src="https://github.com/user-attachments/assets/8cad2e09-35af-4923-9c8e-b7b5fe63a091" />
+
+
+## Future Improvements
+The website currently uses HTTP. A future improvement will be to introduce Amazon CloudFront and HTTPS to provide secure content delivery.
 
