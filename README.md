@@ -13,7 +13,7 @@ The architecture is being developed in stages, with consideration given to secur
 |---|---|---|
 | [Identity and Access Management](01-Identity-and-Access-Management/README.md) | IAM, S3, EC2, CloudWatch | Implemented and tested |
 | DNS Management | Route 53 | Configured |
-| [Static Website Hosting](03-S3-Website-Hosting/README.md) | S3, Route 53 | In progress |
+| [Static Website Hosting](03-S3-Website-Hosting/README.md) | S3, Route 53 | Implemented and Tested |
 
 ## Architectural Principles
 
